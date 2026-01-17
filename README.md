@@ -1,13 +1,13 @@
-Data Visualization Project – Football Leagues Analysis
-Overview
+# Data Visualization Project – Football Leagues Analysis
+## Overview
 
 This project focuses on exploratory data analysis and visualization of professional football player performance across three top European leagues. Using a Kaggle dataset, the analysis investigates attacking and defensive effectiveness through carefully selected metrics and visual storytelling.
 
 The notebook demonstrates how data filtering, feature engineering, and visualization techniques can be combined to answer real football analytics questions.
 
-Dataset
+## Dataset
 
-Source: Kaggle
+**Source: Kaggle**
 
 Content: Player-level statistics for the current football season
 
@@ -19,7 +19,7 @@ La Liga
 
 Bundesliga
 
-Data Preprocessing
+## Data Preprocessing
 
 To ensure meaningful comparisons and remove outliers:
 
@@ -29,7 +29,7 @@ Players with ≤ 1000 minutes played were excluded
 
 Dataset reduced from 165 players to a cleaner subset
 
-Feature Engineering
+## Feature Engineering
 
 Several advanced performance metrics were created, including:
 
@@ -43,7 +43,7 @@ Defensive metrics such as tackles, interceptions, and blocks
 
 These metrics allow fair comparisons independent of playing time.
 
-Analysis & Visualizations
+## Analysis & Visualizations
 
 The project answers multiple football analytics questions, including:
 
@@ -59,7 +59,7 @@ Who is the most effective player based on goal involvements per 90?
 
 Is there a relationship between assists and expected assists (xA)?
 
-Visualization techniques used:
+## Visualization techniques used:
 
 Scatter plots
 
@@ -69,7 +69,7 @@ Heat Map
 
 Comparative league-level visualizations
 
-Key Insights
+## Key Insights
 
 The Premier League shows higher defensive aggression compared to other leagues
 
@@ -79,7 +79,7 @@ Goal involvement per 90 minutes highlights efficiency over raw totals
 
 Assists and expected assists show correlation, but with notable outliers
 
-Technologies Used
+## Technologies Used
 
 Python
 
@@ -88,6 +88,8 @@ Pandas
 Matplotlib
 
 Seaborn
+
+Plotly
 
 Jupyter Notebook / Google Colab
 
